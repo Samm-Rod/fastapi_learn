@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy 
+asyncpg
+alembic 
+psycopg2-binary
+python-dotenv
+pyjwt
+pyjwt[crypto]
+pwdlib[argon2]
+python-multipart
